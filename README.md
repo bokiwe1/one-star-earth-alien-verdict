@@ -8,10 +8,10 @@
 
 ## My entry
 
-The minibar charged me $18 for a bottle of water, and the Wi-Fi asked me to rate my stay before I checked in. One star.
+The minibar charged me for tap water, and a seagull stole my spare tentacle from the balcony. One star, would not orbit again.
 
 ## How to run
 
-1. Python 3.10 or newer.
+1. Python 3.10 or newer is installed.
 2. Run `python main.py`.
-3. The program writes `verdict.txt` next to the script.
+3. The program writes the entry to `entry.txt`.
